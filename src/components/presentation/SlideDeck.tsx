@@ -135,7 +135,7 @@ export function SlideDeck({ children }: SlideDeckProps) {
 // Helper components for slide content
 export function SlideTitle({ children, className }: { children: ReactNode; className?: string }) {
   return (
-    <h1 className={cn("text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8 md:mb-12 text-balance leading-tight bg-clip-text text-transparent bg-gradient-to-br from-foreground to-foreground/70", className)}>
+    <h1 className={cn("text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8 md:mb-12 text-balance leading-[1.15] pb-2 bg-clip-text text-transparent bg-gradient-to-br from-foreground to-foreground/70", className)}>
       {children}
     </h1>
   );

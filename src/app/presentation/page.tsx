@@ -1,34 +1,71 @@
-import { SlideDeck, SlideTitle, SlideContent, SlideHighlight } from "@/components/presentation/SlideDeck";
-import { MoveRight, Star, GitMerge, FileCode2, Sparkles, MessageSquare, Globe, Users, Code, Zap, Lightbulb } from "lucide-react";
+import {
+  SlideDeck,
+  SlideTitle,
+  SlideContent,
+  SlideHighlight,
+} from "@/components/presentation/SlideDeck";
+import {
+  MoveRight,
+  Star,
+  GitMerge,
+  Sparkles,
+  Globe,
+  Users,
+  Code,
+  Zap,
+  Lightbulb,
+  Lock,
+  Unlock,
+  Cpu,
+  Server,
+  Heart,
+  Baby,
+  Languages,
+  Github,
+  Scale,
+  Network,
+  Terminal,
+  ShieldCheck,
+} from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 
 export const metadata = {
-  title: "Why prompts.chat? | Presentation",
-  description: "Discover why prompts are more important than ever in the agentic era.",
+  title: "Özgür Ajanlar için Özgür Promptlar | prompts.chat",
+  description:
+    "Açık LLM/SLM çağında özgür prompt altyapısının neden kritik olduğuna dair bir konuşma.",
 };
 
 export default function PresentationPage() {
   return (
     <SlideDeck>
-      {/* 1. Title Slide */}
+      {/* 1 — Açılış */}
       <div className="flex flex-col items-center justify-center text-center h-full">
         <div className="w-24 h-24 bg-primary/10 rounded-3xl flex items-center justify-center mb-8 rotate-12 transition-transform hover:rotate-0 duration-500">
           <Sparkles className="w-12 h-12 text-primary" />
         </div>
-        <SlideTitle className="mb-6">Why prompts.chat?</SlideTitle>
-        <SlideContent className="max-w-3xl mb-12">Discover why prompts are more important than ever in the agentic era.</SlideContent>
-        <p className="text-sm text-muted-foreground animate-pulse mt-8">
-          Use arrow keys <MoveRight className="inline w-4 h-4 mx-1" /> or swipe to navigate
+        <SlideTitle className="mb-6">Özgür Ajanlar için Özgür Promptlar</SlideTitle>
+        <SlideContent className="max-w-3xl mb-12">
+          Açık LLM&apos;ler ve cihaz üzerindeki SLM&apos;ler çağında prompt&apos;lar neden{" "}
+          <SlideHighlight>özgür</SlideHighlight> olmak zorunda?
+        </SlideContent>
+        <p className="text-lg text-muted-foreground mt-4">
+          prompts.chat · CC0 · 151K+ ⭐
+        </p>
+        <p className="text-sm text-muted-foreground animate-pulse mt-12">
+          İlerlemek için ok tuşları <MoveRight className="inline w-4 h-4 mx-1" />
         </p>
       </div>
 
-      {/* 2. The Genesis */}
+      {/* 2 — Ben kimim / proje nedir */}
       <div className="flex flex-col justify-center h-full">
         <Star className="w-12 h-12 text-yellow-500 mb-6" />
-        <SlideTitle>The History of prompts.chat</SlideTitle>
+        <SlideTitle>prompts.chat nedir?</SlideTitle>
         <SlideContent>
-          From a simple repository to a full-fledged platform. We started as Awesome ChatGPT Prompts, and evolved to support the entire AI community with typed prompts, workflows, and skills.
+          2022&apos;de <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight> olarak
+          başladı. Bugün, dünyanın <SlideHighlight>en büyük özgür prompt
+          kütüphanesi</SlideHighlight>: 151 binden fazla GitHub yıldızı, binlerce
+          katkıcı, 17 dil.
         </SlideContent>
         <div className="mt-12 p-6 bg-muted/50 rounded-2xl border border-border max-w-2xl">
           <p className="text-lg text-foreground font-mono">
@@ -37,198 +74,374 @@ export default function PresentationPage() {
         </div>
       </div>
 
-      {/* 3. The Paradigm Shift */}
+      {/* 3 — Açık LLM/SLM dalgası */}
       <div className="flex flex-col justify-center h-full">
-        <Zap className="w-12 h-12 text-blue-500 mb-6" />
-        <SlideTitle>The Agentic Era</SlideTitle>
+        <Cpu className="w-12 h-12 text-blue-500 mb-6" />
+        <SlideTitle>Açık Modeller Yaygınlaştı</SlideTitle>
         <SlideContent>
-          Why are prompts still important? Because agents need instructions. As AI becomes more autonomous, the quality of instructions determines the quality of the outcome.
+          <ul className="space-y-4 list-disc list-inside ml-4 text-foreground/80">
+            <li>
+              <SlideHighlight>LLM&apos;ler:</SlideHighlight> Deepseek, Llama,
+              Mistral, Qwen
+            </li>
+            <li>
+              <SlideHighlight>SLM&apos;ler (cihaz üstü):</SlideHighlight> Phi,
+              Gemma
+            </li>
+          </ul>
+          <p className="mt-8 text-2xl md:text-3xl">
+            Model ağırlıkları artık <SlideHighlight>özgür</SlideHighlight>.
+          </p>
         </SlideContent>
       </div>
 
-      {/* 4. The Core Question */}
+      {/* 4 — Ama bir şey eksik */}
       <div className="flex flex-col items-center justify-center text-center h-full">
         <Lightbulb className="w-16 h-16 text-yellow-400 mb-8" />
-        <SlideTitle className="text-5xl md:text-6xl">Wait, isn't AI getting smarter?</SlideTitle>
+        <SlideTitle className="text-5xl md:text-6xl">
+          Ama bir katman hâlâ tescilli.
+        </SlideTitle>
         <SlideContent className="max-w-4xl mt-8">
-          Yes, but <SlideHighlight>smart AI still needs direction.</SlideHighlight>
-          <br /><br />
-          A genius without instructions is just a very capable idle machine.
+          Modelin gerçekten ne yapacağını belirleyen şey ağırlıklar değil —{" "}
+          <SlideHighlight>prompt&apos;lar</SlideHighlight>.
         </SlideContent>
       </div>
 
-      {/* 5. The Agentic Need */}
+      {/* 5 — Prompt = kontrol katmanı */}
       <div className="flex flex-col justify-center h-full">
-        <SlideTitle>The Agentic Need</SlideTitle>
+        <Terminal className="w-12 h-12 text-purple-500 mb-6" />
+        <SlideTitle>Prompt: Yeni Kontrol Katmanı</SlideTitle>
         <SlideContent>
-          Agents require precise instructions, constraints, and goal definitions.
-          <ul className="mt-8 space-y-6 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
-            <li>What tools can they use?</li>
-            <li>What are their boundaries?</li>
-            <li>How should they format the output?</li>
-            <li>What tone should they adopt?</li>
+          Yapay zeka ajanları prompt&apos;larla yönlendirilir. Bir ajanın{" "}
+          <SlideHighlight>ne yapacağını</SlideHighlight>,{" "}
+          <SlideHighlight>nasıl düşüneceğini</SlideHighlight> ve{" "}
+          <SlideHighlight>hangi sınırlar içinde kalacağını</SlideHighlight>{" "}
+          belirleyen şey prompt&apos;lardır.
+        </SlideContent>
+      </div>
+
+      {/* 6 — Ajan anatomisi */}
+      <div className="flex flex-col justify-center h-full">
+        <SlideTitle>Bir Ajanın Anatomisi</SlideTitle>
+        <SlideContent>
+          <ul className="mt-4 space-y-6 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
+            <li>System prompt — kimliği ve sınırları</li>
+            <li>Tool talimatları — neyi nasıl çağıracağı</li>
+            <li>Few-shot örnekler — düşünme biçimi</li>
+            <li>Çıktı şeması — formatı ve kalitesi</li>
+          </ul>
+          <p className="mt-8 text-xl md:text-2xl">
+            Hepsi prompt. Hepsi <SlideHighlight>kod kadar kritik</SlideHighlight>.
+          </p>
+        </SlideContent>
+      </div>
+
+      {/* 7 — Özgür model + tescilli prompt = paradoks */}
+      <div className="flex flex-col items-center justify-center text-center h-full">
+        <Lock className="w-16 h-16 text-red-500 mb-8" />
+        <SlideTitle className="text-5xl md:text-6xl">
+          Özgür model, tescilli prompt?
+        </SlideTitle>
+        <SlideContent className="max-w-4xl mt-8">
+          Model özgür olsa bile, kullanıcı prompt&apos;u kontrol eden{" "}
+          <SlideHighlight>üçüncü bir tarafa</SlideHighlight> bağımlı kalır.
+          <br />
+          <br />
+          Bu, açık kaynağın vaadini boşa çıkarır.
+        </SlideContent>
+      </div>
+
+      {/* 8 — SLM odaklı */}
+      <div className="flex flex-col justify-center h-full">
+        <Zap className="w-12 h-12 text-green-500 mb-6" />
+        <SlideTitle>SLM&apos;lerde Prompt = Her Şey</SlideTitle>
+        <SlideContent>
+          1T+ parametreli modellerin &quot;sağduyusuna&quot; sahip olmayan küçük
+          modeller; iyi çıktıyı ancak{" "}
+          <SlideHighlight>iyi tasarlanmış, savaşta sınanmış prompt&apos;larla</SlideHighlight>{" "}
+          üretebilir.
+          <br />
+          <br />
+          Cihaz üstünde çalışan özgürlük, prompt özgürlüğü olmadan eksiktir.
+        </SlideContent>
+      </div>
+
+      {/* 9 — Özgür yazılım perspektifi */}
+      <div className="flex flex-col justify-center h-full">
+        <Heart className="w-12 h-12 text-rose-500 mb-6" />
+        <SlideTitle>Dört Özgürlük, Prompt İçin de Geçerli</SlideTitle>
+        <SlideContent>
+          <ul className="space-y-4 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
+            <li>0 — Çalıştırma özgürlüğü</li>
+            <li>1 — İnceleme ve değiştirme özgürlüğü</li>
+            <li>2 — Yeniden dağıtma özgürlüğü</li>
+            <li>3 — Geliştirilmiş sürümleri paylaşma özgürlüğü</li>
+          </ul>
+          <p className="mt-8 text-xl md:text-2xl">
+            Prompt&apos;lar da <SlideHighlight>yazılımdır</SlideHighlight>.
+          </p>
+        </SlideContent>
+      </div>
+
+      {/* 10 — Neden CC0 */}
+      <div className="flex flex-col justify-center h-full">
+        <Scale className="w-12 h-12 text-amber-500 mb-6" />
+        <SlideTitle>Neden CC0 (Kamu Malı)?</SlideTitle>
+        <SlideContent>
+          Prompt bilgisi <SlideHighlight>sıfır kısıtlamayla</SlideHighlight>{" "}
+          paylaşılmalı.
+          <br />
+          <br />
+          Atıf zorunluluğu bile bir ajan zincirinin önünde sürtünmedir. CC0,
+          prompt&apos;ları gerçek anlamda <SlideHighlight>kamu malı</SlideHighlight>{" "}
+          yapar — herkes, her yerde, her amaçla kullanabilir.
+        </SlideContent>
+      </div>
+
+      {/* 11 — Veri özgür, peki ya altyapı? */}
+      <div className="flex flex-col items-center justify-center text-center h-full">
+        <Server className="w-16 h-16 text-primary mb-8" />
+        <SlideTitle className="text-5xl md:text-6xl">
+          Veri özgür. Peki altyapı?
+        </SlideTitle>
+        <SlideContent className="max-w-4xl mt-8">
+          CSV&apos;de prompt yayımlamak yetmez.
+          <br />
+          <br />
+          Yayma, sürümleme, çalıştırma, paylaşma katmanı da{" "}
+          <SlideHighlight>özgür</SlideHighlight> olmalı.
+        </SlideContent>
+      </div>
+
+      {/* 12 — prompts.chat platformu */}
+      <div className="flex flex-col justify-center h-full">
+        <Unlock className="w-12 h-12 text-emerald-500 mb-6" />
+        <SlideTitle>prompts.chat: Uçtan Uca Özgür</SlideTitle>
+        <SlideContent>
+          <ul className="space-y-4 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
+            <li>
+              <SlideHighlight>Veri:</SlideHighlight> CC0
+            </li>
+            <li>
+              <SlideHighlight>Kod:</SlideHighlight> MIT, GitHub&apos;da
+            </li>
+            <li>
+              <SlideHighlight>Self-host:</SlideHighlight> tek komutla kendi
+              sunucunuzda
+            </li>
+            <li>
+              <SlideHighlight>Pluggable:</SlideHighlight> auth, depolama,
+              sağlayıcı
+            </li>
           </ul>
         </SlideContent>
       </div>
 
-      {/* 6. The SLM Revolution */}
+      {/* 13 — Self-host komut */}
       <div className="flex flex-col justify-center h-full">
-        <Globe className="w-12 h-12 text-green-500 mb-6" />
-        <SlideTitle>Crucial for SLMs</SlideTitle>
-        <SlideContent>
-          Small Language Models (SLMs) are the future of edge computing. They require precise, well-crafted prompts to perform tasks accurately without the massive parameter count of frontier models.
-        </SlideContent>
-      </div>
-
-      {/* 7. SLM Constraints */}
-      <div className="flex flex-col justify-center h-full">
-        <SlideTitle>SLM Constraints</SlideTitle>
-        <SlideContent>
-          Smaller models lack the vast "common sense" of 1T+ parameter models.
-          <br /><br />
-          They require <SlideHighlight>highly optimized, battle-tested prompts</SlideHighlight> to punch above their weight class and run efficiently on local devices.
-        </SlideContent>
-      </div>
-
-      {/* 8. The New Primitive */}
-      <div className="flex flex-col justify-center h-full">
-        <FileCode2 className="w-12 h-12 text-purple-500 mb-6" />
-        <SlideTitle>Prompts are New Code Snippets</SlideTitle>
-        <SlideContent>
-          Just as developers copy/paste code snippets from StackOverflow, AI practitioners now share prompt templates. Prompts are the new primitive of programming.
-        </SlideContent>
-        <div className="mt-12 flex items-center gap-4 text-xl md:text-2xl font-mono text-muted-foreground bg-muted p-6 rounded-xl border max-w-fit">
-          <span>const codeSnippet = "..."</span>
-          <MoveRight className="w-6 h-6 text-primary mx-2" />
-          <span className="text-primary">const promptTemplate = "..."</span>
+        <Terminal className="w-12 h-12 text-foreground mb-6" />
+        <SlideTitle>Tek Komutla Kurulum</SlideTitle>
+        <div className="mt-4 p-8 bg-muted/60 rounded-2xl border border-border max-w-3xl font-mono text-xl md:text-2xl">
+          <span className="text-muted-foreground">$ </span>
+          <span className="text-primary">docker compose up</span>
         </div>
+        <SlideContent className="mt-10">
+          Kuruluşlar, ajanlarında kullandıkları prompt&apos;ları{" "}
+          <SlideHighlight>kendi altyapılarında</SlideHighlight> yönetir; istedikleri
+          zaman toplulukla paylaşır.
+        </SlideContent>
       </div>
 
-      {/* 9. Open Source AI */}
+      {/* 14 — MCP */}
       <div className="flex flex-col justify-center h-full">
-        <Users className="w-12 h-12 text-indigo-500 mb-6" />
-        <SlideTitle>Community Sharing</SlideTitle>
+        <Network className="w-12 h-12 text-indigo-500 mb-6" />
+        <SlideTitle>Model Context Protocol</SlideTitle>
         <SlideContent>
-          Nobody learns in isolation. By sharing prompts, we accelerate the collective understanding of how to communicate with AI. It's the open-source movement for human-AI interaction.
+          MCP, Linux Foundation&apos;a devredildi —{" "}
+          <SlideHighlight>açık standart</SlideHighlight>, model-bağımsız bir
+          entegrasyon protokolü.
+          <br />
+          <br />
+          prompts.chat, MCP sunucusu üzerinden{" "}
+          <SlideHighlight>herhangi bir açık modele</SlideHighlight> prompt sağlar.
         </SlideContent>
       </div>
 
-      {/* 10. Collective Intelligence */}
-      <div className="flex flex-col items-center justify-center text-center h-full">
-        <SlideTitle className="text-5xl md:text-6xl">Collective Intelligence</SlideTitle>
-        <SlideContent className="max-w-4xl mt-8">
-          We are building the <SlideHighlight>largest open repository</SlideHighlight> of human-AI interaction patterns.
-          <br /><br />
-          Tested, versioned, and peer-reviewed.
-        </SlideContent>
-      </div>
-
-      {/* 11. Feature - Typed Prompts */}
+      {/* 15 — Mimari diyagramı */}
       <div className="flex flex-col justify-center h-full">
-        <Code className="w-12 h-12 text-red-500 mb-6" />
-        <SlideTitle>Feature: Typed Prompts</SlideTitle>
-        <SlideContent>
-          Natural language is ambiguous. <SlideHighlight>Typed Prompts</SlideHighlight> bring structure.
-          <br /><br />
-          Define inputs, outputs, and variables systematically so prompts can be executed predictably via APIs.
-        </SlideContent>
-      </div>
-
-      {/* 12. Feature - Workflows */}
-      <div className="flex flex-col justify-center h-full">
-        <div className="flex gap-2 mb-6">
-          <div className="w-8 h-8 rounded bg-primary"></div>
-          <MoveRight className="w-8 h-8 text-muted-foreground" />
-          <div className="w-8 h-8 rounded bg-primary/70"></div>
-          <MoveRight className="w-8 h-8 text-muted-foreground" />
-          <div className="w-8 h-8 rounded bg-primary/40"></div>
+        <SlideTitle>Akış</SlideTitle>
+        <div className="mt-8 flex flex-wrap items-center gap-3 text-base md:text-xl font-mono text-foreground bg-muted/60 p-6 rounded-2xl border max-w-fit">
+          <span className="px-3 py-2 bg-background rounded-lg border">
+            prompts.chat
+          </span>
+          <MoveRight className="w-5 h-5 text-primary" />
+          <span className="px-3 py-2 bg-background rounded-lg border">
+            MCP sunucusu
+          </span>
+          <MoveRight className="w-5 h-5 text-primary" />
+          <span className="px-3 py-2 bg-background rounded-lg border">
+            Açık LLM / SLM
+          </span>
+          <MoveRight className="w-5 h-5 text-primary" />
+          <span className="px-3 py-2 bg-background rounded-lg border text-primary">
+            Ajanınız
+          </span>
         </div>
-        <SlideTitle>Feature: Workflows</SlideTitle>
-        <SlideContent>
-          Some tasks are too complex for a single prompt.
-          <br /><br />
-          Chain multiple prompts together to create <SlideHighlight>Workflows</SlideHighlight> — dividing and conquering complex agentic tasks.
+        <SlideContent className="mt-10 text-2xl md:text-3xl">
+          Hiçbir noktada satıcıya kilitlenme yok.
         </SlideContent>
       </div>
 
-      {/* 13. Feature - Agent Skills */}
+      {/* 16 — Topluluk yönetimi */}
       <div className="flex flex-col justify-center h-full">
-        <SlideTitle>Feature: Agent Skills</SlideTitle>
+        <Users className="w-12 h-12 text-pink-500 mb-6" />
+        <SlideTitle>Topluluk Yönetimi</SlideTitle>
         <SlideContent>
-          Equip coding assistants (like Claude, Cursor, Windsurf) with specialized, multi-file capabilities.
-          <br /><br />
-          Give your AI the context and rules it needs to build within your specific tech stack.
+          İçerik <SlideHighlight>topluluğun</SlideHighlight> ve{" "}
+          <SlideHighlight>tüm insanlığın</SlideHighlight>.
+          <br />
+          <br />
+          Binlerce katkıcı, açık yönetişim, şeffaf süreçler.
         </SlideContent>
       </div>
 
-      {/* 14. Feature - Change Requests */}
+      {/* 17 — Change Requests */}
       <div className="flex flex-col justify-center h-full">
         <GitMerge className="w-12 h-12 text-orange-500 mb-6" />
-        <SlideTitle>Feature: Change Requests</SlideTitle>
+        <SlideTitle>Prompt&apos;lar İçin Pull Request</SlideTitle>
         <SlideContent>
-          Prompts evolve. We've introduced <SlideHighlight>Pull Requests for Prompts.</SlideHighlight>
-          <br /><br />
-          Collaborate, suggest improvements, and refine instructions together as a community.
+          <SlideHighlight>Change Request</SlideHighlight> sistemi: prompt&apos;lar
+          versiyonlanır, tartışılır, geliştirilir.
+          <br />
+          <br />
+          Git iş akışının tüm gücü, doğal dile.
         </SlideContent>
       </div>
 
-      {/* 15. For Developers */}
+      {/* 18 — 17 dil */}
       <div className="flex flex-col justify-center h-full">
-        <SlideTitle>For Developers</SlideTitle>
+        <Languages className="w-12 h-12 text-cyan-500 mb-6" />
+        <SlideTitle>17 Dilde Erişim</SlideTitle>
         <SlideContent>
-          prompts.chat isn't just for end-users. With features like Agent Skills, Typed Prompts, and API integrations, it's a vital tool for developers building the next generation of AI apps.
+          İngilizce zorunluluğu olmadan,{" "}
+          <SlideHighlight>kendi dilinizde</SlideHighlight> prompt yazın, paylaşın,
+          çevirin.
+          <br />
+          <br />
+          Özgürlük, yerelleştirme demektir.
         </SlideContent>
       </div>
 
-      {/* 16. For Everyone */}
+      {/* 19 — Geliştiriciler için */}
       <div className="flex flex-col justify-center h-full">
-        <MessageSquare className="w-12 h-12 text-pink-500 mb-6" />
-        <SlideTitle>For Everyone</SlideTitle>
+        <Code className="w-12 h-12 text-violet-500 mb-6" />
+        <SlideTitle>Geliştiriciler İçin</SlideTitle>
         <SlideContent>
-          Discover, collect, and learn from <SlideHighlight>Promptmasters</SlideHighlight>.
-          <br /><br />
-          A beautifully designed, accessible platform to find exactly what you need to make AI work for you.
+          <ul className="space-y-3 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
+            <li>Typed Prompts — yapısal, API üzerinden çalıştırılabilir</li>
+            <li>Workflows — birden çok prompt&apos;ı zincirle</li>
+            <li>Agent Skills — kodlama asistanları için yetenekler</li>
+            <li>MCP — model-bağımsız entegrasyon</li>
+          </ul>
         </SlideContent>
       </div>
 
-      {/* 17. Self-Hosted */}
+      {/* 20 — Güvenlik / denetlenebilirlik */}
       <div className="flex flex-col justify-center h-full">
-        <Globe className="w-12 h-12 text-teal-500 mb-6" />
-        <SlideTitle>Fully Self-Hosted</SlideTitle>
+        <ShieldCheck className="w-12 h-12 text-teal-500 mb-6" />
+        <SlideTitle>Denetlenebilir Prompt</SlideTitle>
         <SlideContent>
-          Your data, your platform.
-          <br /><br />
-          prompts.chat is <SlideHighlight>100% open-source</SlideHighlight> and deployable to any server or cloud provider. Own your organization's prompt library securely.
+          Tescilli prompt&apos;lar bir <SlideHighlight>kara kutudur</SlideHighlight>
+          .
+          <br />
+          <br />
+          Açık prompt&apos;lar incelenebilir, denetlenebilir, güvenliği
+          doğrulanabilir. Kamu kurumları, eğitim, sağlık için olmazsa olmaz.
         </SlideContent>
       </div>
 
-      {/* 18. The Vision */}
+      {/* 21 — Yeni nesil */}
+      <div className="flex flex-col justify-center h-full">
+        <Baby className="w-12 h-12 text-pink-400 mb-6" />
+        <SlideTitle>Peki Ya Çocuklar?</SlideTitle>
+        <SlideContent>
+          Yapay zekayla büyüyen bir nesil var.
+          <br />
+          <br />
+          Onlara <SlideHighlight>tescilli bir kontrol katmanı</SlideHighlight> mı
+          bırakacağız, yoksa{" "}
+          <SlideHighlight>özgür araçlar ve okuryazarlık mı</SlideHighlight>?
+        </SlideContent>
+      </div>
+
+      {/* 22 — Kids platformu */}
+      <div className="flex flex-col justify-center h-full">
+        <Sparkles className="w-12 h-12 text-yellow-400 mb-6" />
+        <SlideTitle>prompts.chat / kids</SlideTitle>
+        <SlideContent>
+          Robot Promi&apos;yle <SlideHighlight>Prompt Land</SlideHighlight>{" "}
+          macerası: çocuklar oyunlarla yapay zekayla nasıl konuşulacağını öğrenir.
+          <br />
+          <br />
+          Çünkü prompt okuryazarlığı, geleceğin{" "}
+          <SlideHighlight>temel okuryazarlığıdır</SlideHighlight>.
+        </SlideContent>
+        <div className="mt-10">
+          <Link href="/kids">
+            <Button
+              size="lg"
+              variant="outline"
+              className="text-lg px-8 py-6 rounded-xl"
+            >
+              prompts.chat/kids
+            </Button>
+          </Link>
+        </div>
+      </div>
+
+      {/* 23 — Çağrı */}
       <div className="flex flex-col items-center justify-center text-center h-full">
-        <SlideTitle className="text-5xl md:text-6xl">The Vision</SlideTitle>
+        <SlideTitle className="text-5xl md:text-6xl">
+          Prompt&apos;lar Özgür Olmalı.
+        </SlideTitle>
         <SlideContent className="max-w-4xl mt-8">
-          To create the <SlideHighlight>standard protocol</SlideHighlight> for human-AI interaction.
-          <br /><br />
-          Where every great instruction is shared, improved, and accessible to all.
+          Çünkü ajan çağında, kontrol katmanı kimin elindeyse,{" "}
+          <SlideHighlight>kontrol onun elindedir</SlideHighlight>.
         </SlideContent>
       </div>
 
-      {/* 19. Call to Action */}
+      {/* 24 — Kapanış / CTA */}
       <div className="flex flex-col items-center justify-center text-center h-full">
         <div className="w-24 h-24 bg-primary/10 rounded-full flex items-center justify-center mb-8">
-          <Users className="w-12 h-12 text-primary" />
+          <Globe className="w-12 h-12 text-primary" />
         </div>
-        <SlideTitle>Join the Community</SlideTitle>
+        <SlideTitle>Teşekkürler</SlideTitle>
         <SlideContent className="max-w-2xl mb-12">
-          Start exploring, sharing, and building the future of AI interaction today.
+          Katkıda bulun, fork&apos;la, kendi sunucunda çalıştır.
         </SlideContent>
         <div className="flex flex-col sm:flex-row gap-4">
-          <Link href="/discover">
-            <Button size="lg" className="text-lg px-8 py-6 rounded-xl">Explore Prompts</Button>
+          <Link href="https://prompts.chat" target="_blank">
+            <Button size="lg" className="text-lg px-8 py-6 rounded-xl">
+              prompts.chat
+            </Button>
           </Link>
-          <Link href="https://github.com/fka/awesome-chatgpt-prompts" target="_blank">
-            <Button size="lg" variant="outline" className="text-lg px-8 py-6 rounded-xl">Star on GitHub</Button>
+          <Link
+            href="https://github.com/f/awesome-chatgpt-prompts"
+            target="_blank"
+          >
+            <Button
+              size="lg"
+              variant="outline"
+              className="text-lg px-8 py-6 rounded-xl"
+            >
+              <Github className="w-5 h-5 mr-2" />
+              GitHub&apos;da Yıldızla
+            </Button>
           </Link>
         </div>
+        <p className="text-sm text-muted-foreground mt-12">
+          CC0 · Kamu Malı · Özgür Yazılım
+        </p>
       </div>
     </SlideDeck>
   );

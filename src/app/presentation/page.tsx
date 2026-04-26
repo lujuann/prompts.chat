@@ -100,7 +100,7 @@ export default function PresentationPage() {
         <SlideContent>
           2022&apos;de <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight> olarak
           başladı. Bugün, dünyanın <SlideHighlight>en büyük özgür prompt
-          kütüphanesi</SlideHighlight>: 160 binden fazla GitHub yıldızı, binlerce
+          kütüphanesi</SlideHighlight>: 160 binden fazla GitHub yıldızı, yüzlerce
           katkıcı, 17 dil.
         </SlideContent>
         <div className="mt-12 p-6 bg-muted/50 rounded-2xl border border-border max-w-2xl">
@@ -337,7 +337,7 @@ export default function PresentationPage() {
           <SlideHighlight>tüm insanlığın</SlideHighlight>.
           <br />
           <br />
-          Binlerce katkıcı, açık yönetişim, şeffaf süreçler.
+          Yüzlerce katkıcı, açık yönetişim, şeffaf süreçler.
         </SlideContent>
       </div>
 

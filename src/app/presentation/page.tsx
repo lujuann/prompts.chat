@@ -76,9 +76,6 @@ export default function PresentationPage() {
         </div>
         <SlideContent>
           <ul className="space-y-3 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
-            <li>
-              <SlideHighlight>prompts.chat</SlideHighlight> kurucusu
-            </li>
             <li>WordPress, Automattic&apos;te Developer Advocate</li>
             <li>
               <SlideHighlight>GitHub Star</SlideHighlight>
@@ -86,6 +83,9 @@ export default function PresentationPage() {
             <li>
               <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight>{" "}
               (160K+&nbsp;⭐) yaratıcısı
+            </li>
+            <li>
+              <SlideHighlight>prompts.chat</SlideHighlight> kurucusu
             </li>
           </ul>
         </SlideContent>

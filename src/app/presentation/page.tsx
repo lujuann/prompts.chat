@@ -70,7 +70,7 @@ export default function PresentationPage() {
           <div>
             <SlideTitle className="mb-2">Fatih Kadir Akın</SlideTitle>
             <p className="text-xl md:text-2xl text-muted-foreground font-mono">
-              @fka
+              @fkadev
             </p>
           </div>
         </div>
@@ -79,7 +79,7 @@ export default function PresentationPage() {
             <li>
               <SlideHighlight>prompts.chat</SlideHighlight> kurucusu
             </li>
-            <li>Automattic&apos;te yazılım mühendisi</li>
+            <li>Automattic&apos;te WordPress ekibinde Developer Advocate</li>
             <li>
               <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight>{" "}
               (160K+&nbsp;⭐) yaratıcısı

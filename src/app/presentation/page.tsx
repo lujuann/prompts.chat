@@ -70,7 +70,7 @@ export default function PresentationPage() {
           <div>
             <SlideTitle className="mb-2">Fatih Kadir Akın</SlideTitle>
             <p className="text-xl md:text-2xl text-muted-foreground font-mono">
-              @fkadev
+              github: @f · x: @fkadev
             </p>
           </div>
         </div>

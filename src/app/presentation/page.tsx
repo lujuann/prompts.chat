@@ -87,7 +87,6 @@ export default function PresentationPage() {
               <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight>{" "}
               (160K+&nbsp;⭐) yaratıcısı
             </li>
-            <li>Açık kaynak ve özgür yazılım savunucusu</li>
           </ul>
         </SlideContent>
       </div>

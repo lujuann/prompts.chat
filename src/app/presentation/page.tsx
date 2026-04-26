@@ -69,6 +69,9 @@ export default function PresentationPage() {
           </div>
           <div>
             <SlideTitle className="mb-2">Fatih Kadir Akın</SlideTitle>
+            <p className="text-xl md:text-2xl text-foreground/80 mb-1">
+              Developer Advocate at WordPress, Automattic
+            </p>
             <p className="text-xl md:text-2xl text-muted-foreground font-mono">
               github: @f · x: @fkadev
             </p>
@@ -76,7 +79,6 @@ export default function PresentationPage() {
         </div>
         <SlideContent>
           <ul className="space-y-3 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
-            <li>WordPress, Automattic&apos;te Developer Advocate</li>
             <li>
               <SlideHighlight>GitHub Star</SlideHighlight>
             </li>

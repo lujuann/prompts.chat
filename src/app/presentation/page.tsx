@@ -50,21 +50,53 @@ export default function PresentationPage() {
           <SlideHighlight>özgür</SlideHighlight> olmak zorunda?
         </SlideContent>
         <p className="text-lg text-muted-foreground mt-4">
-          prompts.chat · CC0 · 151K+ ⭐
+          prompts.chat · CC0 · 160K+ ⭐
         </p>
         <p className="text-sm text-muted-foreground animate-pulse mt-12">
           İlerlemek için ok tuşları <MoveRight className="inline w-4 h-4 mx-1" />
         </p>
       </div>
 
-      {/* 2 — Ben kimim / proje nedir */}
+      {/* 2 — Konuşmacı tanıtımı */}
+      <div className="flex flex-col justify-center h-full">
+        <div className="flex items-center gap-6 mb-8">
+          <div className="w-24 h-24 rounded-full overflow-hidden border-2 border-border bg-muted flex items-center justify-center">
+            <img
+              src="https://github.com/f.png"
+              alt="Fatih Kadir Akın"
+              className="w-full h-full object-cover"
+            />
+          </div>
+          <div>
+            <SlideTitle className="mb-2">Fatih Kadir Akın</SlideTitle>
+            <p className="text-xl md:text-2xl text-muted-foreground font-mono">
+              @fka
+            </p>
+          </div>
+        </div>
+        <SlideContent>
+          <ul className="space-y-3 list-disc list-inside ml-4 text-foreground/80 text-2xl md:text-3xl">
+            <li>
+              <SlideHighlight>prompts.chat</SlideHighlight> kurucusu
+            </li>
+            <li>Automattic&apos;te yazılım mühendisi</li>
+            <li>
+              <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight>{" "}
+              (160K+&nbsp;⭐) yaratıcısı
+            </li>
+            <li>Açık kaynak ve özgür yazılım savunucusu</li>
+          </ul>
+        </SlideContent>
+      </div>
+
+      {/* 3 — Proje nedir */}
       <div className="flex flex-col justify-center h-full">
         <Star className="w-12 h-12 text-yellow-500 mb-6" />
         <SlideTitle>prompts.chat nedir?</SlideTitle>
         <SlideContent>
           2022&apos;de <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight> olarak
           başladı. Bugün, dünyanın <SlideHighlight>en büyük özgür prompt
-          kütüphanesi</SlideHighlight>: 151 binden fazla GitHub yıldızı, binlerce
+          kütüphanesi</SlideHighlight>: 160 binden fazla GitHub yıldızı, binlerce
           katkıcı, 17 dil.
         </SlideContent>
         <div className="mt-12 p-6 bg-muted/50 rounded-2xl border border-border max-w-2xl">

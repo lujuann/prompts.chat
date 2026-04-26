@@ -81,6 +81,9 @@ export default function PresentationPage() {
             </li>
             <li>Automattic&apos;te WordPress ekibinde Developer Advocate</li>
             <li>
+              <SlideHighlight>GitHub Star</SlideHighlight>
+            </li>
+            <li>
               <SlideHighlight>Awesome ChatGPT Prompts</SlideHighlight>{" "}
               (160K+&nbsp;⭐) yaratıcısı
             </li>

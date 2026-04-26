@@ -68,7 +68,7 @@ export default function PresentationPage() {
             />
           </div>
           <div>
-            <SlideTitle className="mb-2">Fatih Kadir Akın</SlideTitle>
+            <SlideTitle className="mb-2 md:mb-2 pb-0">Fatih Kadir Akın</SlideTitle>
             <p className="text-xl md:text-2xl text-foreground/80 mb-1">
               Developer Advocate at WordPress, Automattic
             </p>

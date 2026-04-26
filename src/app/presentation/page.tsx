@@ -79,7 +79,7 @@ export default function PresentationPage() {
             <li>
               <SlideHighlight>prompts.chat</SlideHighlight> kurucusu
             </li>
-            <li>Automattic&apos;te WordPress ekibinde Developer Advocate</li>
+            <li>WordPress, Automattic&apos;te Developer Advocate</li>
             <li>
               <SlideHighlight>GitHub Star</SlideHighlight>
             </li>
